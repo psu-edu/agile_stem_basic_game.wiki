@@ -27,7 +27,9 @@ Currently the assets made for the project do not use baking, but it can help wit
 
 ### FBX exporting
 
-Head to File on the top left of the Screen and hover over the "External Data" section. Press pack resources. Before the next step, make sure the textures (if it exists) folder in your blender project file path is empty. If not, duplicate the textures folder and change the name. (The duplicated texture file is needed when repacking previous projects, rename it back to textures when running into that problem.) Delete the contents of texture file.
+Head to File on the top left of the Screen and hover over the "External Data" section. Press pack resources. Before the next step, make sure the textures (if it exists) folder in your blender project file path is empty. If not, duplicate the textures folder and change the name. (The duplicated texture folder is needed when repacking previous projects, rename it back to textures when running into that problem.) 
+
+Delete the contents of the original texture folder.
 Next we want to unpack resources following the same steps. and choose the first option that appears after unpacking. This creates a texture file (if none existed) and moves all the materials and textures into that folder. Rename that folder into the "project_name_materials" in which is then copied into Github Blender Assets folder.
 
 Export the Blender project as .FBX in Export section of File. Move the .FBX file into Blender Assets in Unity. Click on the prefab and locate the "Extract Materials" part of the prefab. Once clicked, we will select the "project_name_materials" for Unity to find the materials and textures it needs for the .FBX file.
