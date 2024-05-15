@@ -1,6 +1,8 @@
 The ObjectCollision script can be placed on any object as a general purpose script for calling a method if an object touches this object. It should be noted that since this script is general purpose it is recommended for speed performance to make specific scripts based off of this one depending on what collision you are checking. 
 
 
+
+
 There are a few parameters that should be utilized.
 
 CollisionObjects: The objects that you want the collider to check for.
