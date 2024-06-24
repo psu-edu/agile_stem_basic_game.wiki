@@ -23,7 +23,6 @@ There are two methods of exporting so the textures and materials look more simil
 
 ### Baking
 
-(Look for YouTube tutorials for baking textures and materials for more information).
 Some models require baking in order to keep its texture and colors together when it gets transported as a fbx model. 
 
 --Under development--
