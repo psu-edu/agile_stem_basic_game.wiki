@@ -13,7 +13,8 @@ Once downloaded, enter blender and find "preferences" in Edit on top left of the
 
 Once the Blender Kit is installed, browse Blender and get links from the items. You must manually copy the link given, as the copy link button does not work well. Go back into Blender and go to Object Mode (pressing tab switches between Edit Mode and Object Mode). Around the top middle of the screen will be the Blender Kit extension where you will paste the copied link. Press enter after pasting and press the visibility icon to see the results of the item link. 
 
-https://github.com/psu-edu/agile_stem_basic_game/assets/116741900/819a53b2-885f-4f66-bb6e-9be122484641
+
+https://github.com/psu-edu/agile_stem_basic_game/assets/116741900/0eceb0a1-7722-47ec-b826-2f8a8682ef4e
 
 
 Note: Some materials from the site do not produce any results, you must then find a different object. 
