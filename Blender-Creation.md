@@ -5,7 +5,7 @@ https://www.youtube.com/watch?v=B0J27sf9N1Y&list=PLjEaoINr3zgEPv5y--4MKpciLaoQYZ
 
 At the very least, watch from the beginning to the fourth video in the playlist, as the rest are more in depth preparations not relating to making assets for Unity
 
-## Models and Materials
+# Models and Materials
 
 ## Blender Kit
 Blender Kit (https://www.blenderkit.com) has a variety of different models and materials that can be imported into the Blender project. 
@@ -23,19 +23,19 @@ Note: Some materials from the site do not produce any results, you must then fin
 ## TurboSquid
 TurboSquid (https://www.turbosquid.com) also offers a variety of 3D assets, however most would require money in order to get the asset.
 
-## Exporting For Unity
+# Exporting Blender Projects To Unity
 
 Unity allows the assets to be with the usual .blend extension. However, textures and materials used in Blender might not reflect what they look like in Unity if done with .blend.
 
 There are two methods of exporting so the textures and materials look more similar from its original blend file.
 
-### Baking
+## Baking
 
 Some models require baking in order to keep its texture and colors together when it gets transported as a fbx model. 
 
 --Under development--
 
-### FBX exporting
+## FBX exporting
 
 Head to File on the top left of the Screen and hover over the "External Data" section. Press pack resources. Before the next step, make sure the textures (if it exists) folder in your blender project file path is empty. If not, duplicate the textures folder and change the name. (The duplicated texture folder is needed when repacking previous projects, rename it back to textures when running into that problem.) 
 
