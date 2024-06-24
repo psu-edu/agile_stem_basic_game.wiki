@@ -7,6 +7,7 @@ At the very least, watch from the beginning to the fourth video in the playlist,
 
 ## Models and Materials
 
+##Blender Kit
 Blender Kit (https://www.blenderkit.com) has a variety of different models and materials that can be imported into the Blender project. 
 In order to use it, users must first create an account and download Blender Kit located on their site.
 Once downloaded, enter blender and find "preferences" in Edit on top left of the screen. Choose the Add-ons section and select Install in the top right of the menu. Choose the zip that was downloaded from Blender Kit. 
@@ -19,7 +20,7 @@ https://github.com/psu-edu/agile_stem_basic_game/assets/116741900/0eceb0a1-7722-
 
 Note: Some materials from the site do not produce any results, you must then find a different object. 
 
-
+##TurboSquid
 TurboSquid (https://www.turbosquid.com) also offers a variety of 3D assets, however most would require money in order to get the asset.
 
 ## Exporting For Unity
