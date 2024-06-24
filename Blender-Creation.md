@@ -19,6 +19,9 @@ https://github.com/psu-edu/agile_stem_basic_game/assets/116741900/0eceb0a1-7722-
 
 Note: Some materials from the site do not produce any results, you must then find a different object. 
 
+
+TurboSquid (https://www.turbosquid.com) also offers a variety of 3D assets, however most would require money in order to get the asset.
+
 ## Exporting For Unity
 
 Unity allows the assets to be with the usual .blend extension. However, textures and materials used in Blender might not reflect what they look like in Unity if done with .blend.
