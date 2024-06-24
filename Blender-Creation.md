@@ -23,7 +23,10 @@ There are two methods of exporting so the textures and materials look more simil
 
 ### Baking
 
-Currently the assets made for the project do not use baking, but it can help with keeping textures when the assets become more complicated. (Currently not enough information, look for YouTube tutorials for baking)
+(Look for YouTube tutorials for baking textures and materials for more information).
+Some models require baking in order to keep its texture and colors together when it gets transported as a fbx model. 
+
+--Under development--
 
 ### FBX exporting
 
