@@ -17,7 +17,7 @@ Preferably the mesh quality should be as low as possible without affecting the g
 
 # Combining Meshes
 
-Some objects might contain multiple meshes that can take the engine a longer time to generate them due to the amount of batches for each individual mesh. In order t reduce the batch load, which will also help with fps, we will combine meshes. However this step is rather tricky due to it combining the children, meaning you will no longer have access to manipulate the children after the combine.
+Some objects might contain multiple meshes that can take the engine a longer time to generate them due to the amount of batches for each individual mesh. In order to reduce the batch load, which will also help with fps, we will combine meshes. However this step is rather tricky due to it combining the children, meaning you will no longer have access to manipulate the children after the combine.
 
 Free Unity Mesh Combiner :  https://assetstore.unity.com/packages/tools/modeling/mesh-combiner-157192
 The unity add-on gives the user a script to run for combining meshes. This script is called "Mesh Combiner". Add the script to the item being combined and choose the settings for combination.
