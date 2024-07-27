@@ -4,7 +4,7 @@ If there are objects that contain complex shapes, it is best to not use that sha
 
 You can often combine colliders if you want a more complex shape for example if you want a cylinder collider you can use a capsule collider for most of it and then a box collider to give the flat bottoms.
 
-#Optimizing Meshes
+# Optimizing Meshes
 
 Some meshes are super complex and create multiple vertices/triangles that will eventually lag the game when the object is spawned frequently. If possible, the mesh should be reduced in its quality in order to prevent lag.
 
