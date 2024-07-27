@@ -22,7 +22,7 @@ Some objects might contain multiple meshes that can take the engine a longer tim
 Free Unity Mesh Combiner :  https://assetstore.unity.com/packages/tools/modeling/mesh-combiner-157192
 The unity add-on gives the user a script to run for combining meshes. This script is called "Mesh Combiner". Add the script to the item being combined and choose the settings for combination.
 
-Before combining the meshes, it is recommended to make a copy to test the combination. This is because once combined, you can only get it back if the combined mesh was saved into a folder. Ctrl + z will not revert any changes, so having to work on a duplicate will be safer.
+Before combining the meshes, it is recommended to make a copy to test the combination. This is because once combined, you cannot go back to its separate form as Ctrl + z will not revert any changes.
 
 It is recommended tick the "Create multi-material mesh" option as it will allow you to change individual material in the object later on. 
 It is up to the user to decide to tick "deactivate combined children" or "destroy combined children". Deactivating will save the children that were combined and allow future modifications. Deletion saves more space but will make it unmodifiable in the future. 
