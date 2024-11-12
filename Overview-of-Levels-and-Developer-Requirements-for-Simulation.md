@@ -1,0 +1,46 @@
+
+
+The simulation is designed to help users learn about production management and supply chain by applying their knowledge through interactive levels. The following levels are being developed, with the aim of introducing key concepts in manufacturing operations.
+
+## Level 1: Forklift Operations
+
+### Objective
+Introduce users to managing order sizes and adjusting rates to meet demand.
+
+### Scenario
+- The player starts with a balanced production line, where machines and conveyors are set to a steady rate, with no bottlenecks.
+- The user is assigned a single forklift and must manage its order size to fulfill demand without overloading or underutilizing it.
+
+### Player Task
+- Observe the flow of goods and adjust the forklift's rate to ensure the order size matches demand.
+
+### Developer Requirements
+- Design a balanced line configuration with preset machine and conveyor rates.
+- Provide a control interface that allows the player to adjust the forklift's rate.
+- Include visual cues or a dashboard showing the demand being met or exceeded.
+
+---
+
+## Level 2: Identifying Bottlenecks
+
+### Objective
+Teach players how to identify and manage production bottlenecks in order to maintain smooth operations.
+
+### Scenario
+- A random bottleneck will occur each time the player enters this level, where one machine is slowed down compared to others.
+- The player needs to identify the bottleneck, which can be spotted by observing the line or through a dashboard that displays wait times or build-ups at specific points.
+
+### Player Task
+- Detect the bottleneck and adjust the production rates of machines to improve flow while still meeting the overall demand.
+
+### Developer Requirements
+- Implement a random bottleneck generator that slows down one machine each time the level is loaded.
+- Create a dashboard that shows machine rates and the number of waiting entities at each station.
+- Provide controls to adjust the production rates of the machines in order to eliminate the bottleneck.
+
+---
+
+## Future Considerations
+- Provide feedback to players on the impact of their adjustments and decisions to help them learn and improve production flow optimization.
+-Each of these levels can be further expanded by: Level 1- adding more lines with different rates and demans, Level 2: adding more unbalance stations
+
