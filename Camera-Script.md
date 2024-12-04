@@ -7,3 +7,5 @@ Now for determining how the camera will move you will need to put empty objects 
 The camera waypoints object is just to store any waypoints you create. You must place them within the waypoints list in the camera movement script for them to be active.
 
 Make sure that you place the waypoints in the world with the position and rotation that you want the camera to match.
+
+As for taking a video, at this moment it is simply displayed to your scene view within the editor when it is active. I have been using screen recording software to record and crop the video from there. However, there is most likely a way to have the camera simply record and save a video if that is preferred, however it is not currently a feature of this script.
