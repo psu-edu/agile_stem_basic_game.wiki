@@ -11,4 +11,6 @@
 	- If you don't copy over the meta files, the relationships between prefabs, scene, and scripts won't work properly.
 - The only other thing that needs to be set up is the credentials for the Azure project. Create a folder in `C:\Users\[username]\` called `.openai`.
 - Into the new folder `.openai`, add the `auth.json` file (also found in the compressed folder). Open the file in a text editor and fill in the arguments from your Azure project (currently empty strings).
+
+### OpenAI Integration Resources
 [OpenAI-Integration-Resources.zip](https://github.com/user-attachments/files/18658358/OpenAI-Integration-Resources.zip)
