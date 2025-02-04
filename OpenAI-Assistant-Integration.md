@@ -14,4 +14,5 @@
 - Into the new folder `.openai`, add the `auth.json` file (also found in the compressed folder). Open the file in a text editor and fill in the arguments from your Azure project (currently empty strings).
 
 ### OpenAI Integration Resources
-[OpenAI-Integration-Resources.zip](https://github.com/user-attachments/files/18658790/OpenAI-Integration-Resources.zip)
+[OpenAI-Integration-Resources.zip](https://github.com/user-attachments/files/18658836/OpenAI-Integration-Resources.zip)
+
