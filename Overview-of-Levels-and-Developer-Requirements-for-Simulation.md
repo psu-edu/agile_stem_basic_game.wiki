@@ -2,6 +2,19 @@
 
 The simulation is designed to help users learn about production management and supply chain by applying their knowledge through interactive levels. The following levels are being developed, with the aim of introducing key concepts in manufacturing operations.
 
+## Tutorials
+
+Help users understand the basic concepts of the game and how each asset changes aspects of the game.
+This can be shown through objectives in the tutorials and guidebooks.
+
+### Guidebook
+All of the looping videos and Render Textures for the guidebook will be stored in "Assets\Imported Assets\Blender Assets\asset_screenshots".
+
+
+In order to create the looping images for guidebooks, developers set up the scene to record an asset. To do so, enter the "Animations" scene and paste the coordinates of previous assets already in the scene. Adjust the positioning of the new asset to fit in the middle and in a reasonable size relative to the camera. Give the asset the "Hover" script, setting Amp as 0 and rotate speed as 2 (or any other reasonable rotation speed). Play the scene in maximized Game window and record. Edit the recorded video by cropping out the none game scene background and fill it onto the 4:3 Aspect Ratio. Make sure the video loops well and export it at 720p (or higher).
+
+To add the video into the guidebook, make sure the RawImage object has video player component. Insert the video into the Video Player component in "Video Clip". Check boxes for Loop and Mute. For Render Mode, choose Render Texture and add a 640 x 480 Render Texture. Alternatively, you can duplicate any of the "..._render.renderTexture" in "Assets\Imported Assets\Blender Assets\asset_screenshots". Just make sure to resolve errors when you change the name of the duplicated render texture. Finally in Raw Image component, choose the newly created renderTexture in the "Texture" section.
+
 ## Level 1: Forklift Operations
 
 ### Objective
