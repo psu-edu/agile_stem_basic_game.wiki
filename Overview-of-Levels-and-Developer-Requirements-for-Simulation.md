@@ -36,13 +36,13 @@ Introduce users to managing order sizes and adjusting rates to meet demand.
 - 1 active factory line
 - User cannot change any conveyor or machine speeds, can only order shipments of bottles
 - Funnel can hold 150 bottles
-
 - Goal 1: Have line running consistently for 1 minute
 - Goal 2: Produce 300 Bottles
-
 - Starting points: 1000
 - 1 point lost per second
 - 5 points lost per second that forklift needs to wait for funnel to have room
+- 1 free order, loses 50 points for each order after that
+- 2 free shipments, loses 50 points for each order after that
 
 ### Level 2:
 - 2 active factory lines
@@ -50,6 +50,11 @@ Introduce users to managing order sizes and adjusting rates to meet demand.
 - Funnels can hold 150 bottles
 - Goal 1: Have both lines running consistently for 1 minute
 - Goal 2: Produce 600 Bottles
+- Starting points: 1000
+- 1 point lost per second
+- 5 points lost per second that forklift needs to wait for funnel to have room
+- 1 free order, loses 50 points for each order after that
+- 4 free shipments, loses 50 points for each order after that
 
 ### Level 3:
 - 3 active factory lines
@@ -57,7 +62,11 @@ Introduce users to managing order sizes and adjusting rates to meet demand.
 - Funnels can hold 150 bottles
 - Goal 1: Have all lines running consistently for 1 minute
 - Goal 2: Produce 900 Bottles
-
+- Starting points: 1000
+- 1 point lost per second
+- 5 points lost per second that forklift needs to wait for funnel to have room
+- 1 free order, loses 50 points for each order after that
+- 6 free shipments, loses 50 points for each order after that
 
 ---
 
@@ -77,6 +86,34 @@ Teach players how to identify and manage production bottlenecks in order to main
 - Implement a random bottleneck generator that slows down one machine each time the level is loaded.
 - Create a dashboard that shows machine rates and the number of waiting entities at each station.
 - Provide controls to adjust the production rates of the machines in order to eliminate the bottleneck.
+
+### Level 1:
+- 1 active factory line
+- User can adjust machine and conveyor speeds
+- Shipments are ordered at a constant pace on their own, user cannot order bottles
+- There is 1 machine or conveyor set to a slower pace to create a bottleneck, user needs to find and adjust the speed
+- Goal 1: Find and Fix All Bottlenecks
+- Starting points: 1000
+- 1 point lost per second
+
+### Level 2:
+- 1 active factory line
+- User can adjust machine and conveyor speeds
+- Shipments are ordered at a constant pace on their own, user cannot order bottles
+- There is 2 machines or conveyors set to a slower pace to create a bottleneck, user needs to find and adjust the speed
+- Goal 1: Find and Fix All Bottlenecks
+- Starting points: 1000
+- 1 point lost per second
+
+### Level 3:
+- 2 active factory lines
+- User can adjust machine and conveyor speeds
+- Shipments are ordered at a constant pace on their own, user cannot order bottles
+- There are 2 machine or conveyor set to a slower pace per line to create a bottleneck, user needs to find and adjust the speed
+- Goal 1: Find and Fix All Bottlenecks
+- Starting points: 1000
+- 1 point lost per second
+
 
 ---
 
