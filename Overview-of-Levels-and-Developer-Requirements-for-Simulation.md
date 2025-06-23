@@ -70,7 +70,7 @@ Introduce users to managing order sizes and adjusting rates to meet demand.
 
 ---
 
-## Level 2: Identifying Bottlenecks
+## Identifying Bottleneck Levels
 
 ### Objective
 Teach players how to identify and manage production bottlenecks in order to maintain smooth operations.
