@@ -15,7 +15,7 @@ In order to create the looping images for guidebooks, developers set up the scen
 
 To add the video into the guidebook, make sure the RawImage object has video player component. Insert the video into "Video Clip" of Video Player component. Check boxes for Loop and Mute. For Render Mode, choose Render Texture and add a 640 x 480 Render Texture. Alternatively, you can duplicate any of the "..._render.renderTexture" in "Assets\Imported Assets\Blender Assets\asset_screenshots". Just make sure to resolve errors when you change the name of the duplicated render texture. Finally in Raw Image component, choose the newly created renderTexture in the "Texture" section.
 
-## Level 1: Forklift Operations
+## Forklift Operations Levels
 
 ### Objective
 Introduce users to managing order sizes and adjusting rates to meet demand.
@@ -31,6 +31,33 @@ Introduce users to managing order sizes and adjusting rates to meet demand.
 - Design a balanced line configuration with preset machine and conveyor rates.
 - Provide a control interface that allows the player to adjust the forklift's rate.
 - Include visual cues or a dashboard showing the demand being met or exceeded.
+
+### Level 1:
+- 1 active factory line
+- User cannot change any conveyor or machine speeds, can only order shipments of bottles
+- Funnel can hold 150 bottles
+
+- Goal 1: Have line running consistently for 1 minute
+- Goal 2: Produce 300 Bottles
+
+- Starting points: 1000
+- 1 point lost per second
+- 5 points lost per second that forklift needs to wait for funnel to have room
+
+### Level 2:
+- 2 active factory lines
+- User cannot change any conveyor or machine speeds, can only order shipments of bottles
+- Funnels can hold 150 bottles
+- Goal 1: Have both lines running consistently for 1 minute
+- Goal 2: Produce 600 Bottles
+
+### Level 3:
+- 3 active factory lines
+- User cannot change any conveyor or machine speeds, can only order shipments of bottles
+- Funnels can hold 150 bottles
+- Goal 1: Have all lines running consistently for 1 minute
+- Goal 2: Produce 900 Bottles
+
 
 ---
 
