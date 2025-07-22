@@ -18,4 +18,6 @@
 - If a user got a high score, then it updates the leaderboard file as well
 
 ## Cost Equation:
-CurrentMoney = StartingMoney - ((CostPerSecond)(SecondsPast)+(CostPerBottle)(BottlesOrdered)+(CostPerShipment)(NumShipmentOrdered)+(CostPerOrder)(NumOrderMade) + (CostForStorage)(TotalTimeStored)) + ((ProfitPerOnTime)(NumOnTimeBottles)+(ProfitPerLate)(NumLateBottles))
+CurrentMoney = StartingMoney  
+- ((CostPerSecond)(SecondsPast)+(CostPerBottle)(BottlesOrdered)+(CostPerShipment)(NumShipmentOrdered)+(CostPerOrder)(NumOrderMade)  
++ (CostForStorage)(TotalTimeStored)) + ((ProfitPerOnTime)(NumOnTimeBottles)+(ProfitPerLate)(NumLateBottles))
