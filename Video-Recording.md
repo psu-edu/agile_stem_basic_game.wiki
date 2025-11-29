@@ -8,4 +8,6 @@ The videos are currently stored in assets/recordings, although this can be chang
 
 In order to change the video quality, you need to change it within the editor. To do this, go to Window -> General -> Recorder. Then in the Recorder Window, you can change values such as Target FPS Value under Frame Rate, or within the VideoData Recorder, you can change Output Resolution or Encoding Quality.
 
+WITH THE CURRENT VERSION OF UNITY THAT THIS GAME IS RUNNING ON THIS DOES NOT ACTUALLY WORK, THE GAME WOULD NEED TO BE UPDATED TO A NEW VERSION OF UNITY.
+
 As a lot of video time will supposedly be captured it is a good idea to have some way of transferring the videos to another storage location as storage gets full.
