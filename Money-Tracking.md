@@ -5,11 +5,9 @@
 - Cost per shipment made: For every forklift shipment the user requests, could lose points if too many shipments made as that would be wasting resources
 - Cost per second a shipment must wait: If a shipment was scheduled, but the forklift must wait because it was not properly planned and there is not enough room in the bottle funnel for the shipment, then the user loses points per second that it must wait.
 - Cost per bottle
-
-## Need to Add:
 - Profit per on time bottle
 - Profit per late bottle
-- Cost for storage of bottles
+- Cost for storage of bottles per bottle per second
 
 ## Saving Points:
 - All points and leaderboards are saved to files
