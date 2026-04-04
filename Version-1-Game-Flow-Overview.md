@@ -16,6 +16,9 @@
 ### Ordering Tutorial (Tutorials Scene):
 - Must complete the tasks in the quest list to continue to level 1
 
+### Order Preparation Scene
+- Answer initial questions and practice planning for demand
+
 ### Ordering Level 1 (Multiple Factory Lines Scene):
 - Must complete the tasks in the quest list to continue to level 2
 - 2 demand orders come in which the user must order bottles for
@@ -27,12 +30,5 @@
 ### Ordering Level 3 (Multiple Factory Lines Scene):
 - Same as level 1 but with 6 demand orders and 3 Factory Lines
 
-### Current Major Tasks To Complete:
-- Add post review phase after level 3
-- Add data collection
-- Update Level timing/difficulty
-- Do testing to search for bugs and usability issues
-
-### Currently Require:
-- Questions for levels 2 and 3 that differ from the level 1 questions
-- How we want the post level recap scene to appear
+### Ordering Reflection
+- Answer Reflection questions on actions taken and challenges
