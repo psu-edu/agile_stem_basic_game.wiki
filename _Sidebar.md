@@ -1,6 +1,6 @@
 ## Level Design
 - [[Version 1 Game Flow Overview]]
-- [[Overview of Levels and Developer Requirements for Simulation]]
+- [[Overview of Version 1 Levels and Developer Requirements for Simulation]]
 - [[Localization and Start Screen Canvas Organization]]
 
 ## Scripts
