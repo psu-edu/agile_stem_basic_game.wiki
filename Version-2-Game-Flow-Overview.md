@@ -39,5 +39,6 @@
 
 ### To be completed:
 - Looking over and updating Questions and Story elements
+- Add changes to the question answering system, so that the user can see each question individually and answer them one at a time. 
 - Implementing AI chatbot into these levels
 - Ensuring that all required data collection that is now needed is being collected including number of bottles dropped from buffers, speed of machines and conveyors, where and what the bottleneck was
