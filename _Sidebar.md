@@ -1,0 +1,21 @@
+## Level Design
+[[Version 1 Game Flow Overview]]
+[[Overview of Levels and Developer Requirements for Simulation]]
+[[Localization and Start Screen Canvas Organization]]
+
+## Scripts
+[[Overview of Scripts and Connections]]
+[[Data Collection]]
+[[Video Recording]]
+[[Money Tracking]]
+[[Quest Systems for Levels and Tutorials]]
+[[Object Pooling]]
+[[OpenAI Assistant Integration]]
+[[Ray Casting]]
+[[Camera Script]]
+[[General-Purpose Object Collision]]
+
+## Other Tools and Info
+[[Blender Creation]]
+[[Lag Prevention]]
+[[Uploading Large Files and Folders to GitHub]]
