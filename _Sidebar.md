@@ -18,6 +18,7 @@
 - [[General Purpose Object Collision]]
 
 ## Other Tools and Info
+- [[How To Merge Unity Branches]]
 - [[Blender Creation]]
 - [[Lag Prevention]]
 - [[Uploading Large Files and Folders to GitHub]]
