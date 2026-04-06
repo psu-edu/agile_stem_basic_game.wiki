@@ -13,7 +13,7 @@
 - [[OpenAI Assistant Integration]]
 - [[Ray Casting]]
 - [[Camera Script]]
-- [[General-Purpose Object Collision]]
+- [[General Purpose Object Collision]]
 
 ## Other Tools and Info
 - [[Blender Creation]]
