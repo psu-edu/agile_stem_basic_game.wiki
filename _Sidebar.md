@@ -5,6 +5,7 @@
 
 ## Scripts
 - [[Overview of Scripts and Connections]]
+- [[Stage Controller]]
 - [[Data Collection]]
 - [[Video Recording]]
 - [[Money Tracking]]
