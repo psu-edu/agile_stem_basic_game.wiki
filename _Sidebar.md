@@ -11,6 +11,7 @@
 - [[Money Tracking]]
 - [[Quest Systems for Levels and Tutorials]]
 - [[Object Pooling]]
+- [[Time Controller]]
 - [[OpenAI Assistant Integration]]
 - [[Ray Casting]]
 - [[Camera Script]]
