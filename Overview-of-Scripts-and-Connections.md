@@ -70,9 +70,13 @@ While the name of this script is similar for the forklift orders, this script is
 
 This script handles the specifics of each level when they are loaded. It utilizes the GameData object to know which level has been loaded. When the scene is loaded, it then calls a function for that level which goes to the other scripts to set how they should function for that level.
 
+[[Stage Manager]]
+
 ## TimeController
 
 This script handles the speed of the level. It should be noted that at high speeds the physics interactions to not behave accurately, so this should only be used when the player cannot see it. For example, it is used to speed up the lines for the planning or bottleneck levels during the loading phase. To make everything work at these speeds, other scripts such as the machine manager access the speed multiplier variable within this script to determine how fast to operate.
+
+[[Time Controller]]
 
 ## GameData
 
