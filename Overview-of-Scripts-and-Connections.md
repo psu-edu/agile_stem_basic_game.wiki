@@ -94,6 +94,8 @@ This script handles the money/points that a player has as they play the game. It
 
 ## ConveyorLine
 
+[[Quest System for Levels and Tutorials]]
+
 This script holds references and functions for changing all the machines and parts within a single conveyor line. It is mainly referenced by the stage controller for setting up levels. 
 
 # Quest System
