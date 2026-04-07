@@ -19,3 +19,46 @@
 CurrentMoney = StartingMoney  
 -((CostPerSecond)(SecondsPast)+(CostPerBottle)(BottlesOrdered)+(CostPerShipment)(NumShipmentOrdered)+(CostPerOrder)(NumOrderMade)+(CostForStorage)(TotalTimeStored))  
 +((ProfitPerOnTime)(NumOnTimeBottles)+(ProfitPerLate)(NumLateBottles))
+
+## Estimating Maximum Profit
+
+The most optimal way to run this factory would be to determine the minimum number of forklift releases required to transport the bottles into the funnel, and then divide the number of required bottles evenly between those releases. You would then have those releases come in perfectly once there were no bottles left in the funnel. You would only set one order with all of the releases, the forklift would never be delayed, and you would sell all of the bottles on time.
+
+The following calculation estimates the best cost using an estimated storage/processing cost per bottle.
+
+Required information:
+
+n  = number of packages of 12 bottles requested for demand
+total number of bottles = 12n
+
+Cost for each bottle mold material = $1
+Cost for each order set = $50
+Cost for each forklift release = $50
+Cost for time forklift delayed = $5
+Cost per second per bottle in storage/processing = $0.01 
+Bottles are counted for this from the time they are dropped in the funnel until they are removed as a package
+
+Profit for each bottle sold on time = $5
+Profit for each bottle sold late = $3
+
+Total cost for bottle mold material = $12n: 1 dollar per bottle
+
+Cost for order set = $50: only one order set
+
+Number of forklift releases = ceiling rounded((12n)/150)
+Cost for releases = $50 * ceiling rounded((12n)/150)
+
+Cost for time forklift delayed = $0: No delays
+
+Estimated time cost per bottle = 188.25 / 144 = 1.307
+Estimated tottle processing cost = ($1.307)12n
+This is the part that is estimated based on the time cost that it took for 144 bottles to be processed within a conveyor line, for this equation to be more efficient, update this value
+
+
+Gross Revenue = $5(12n): as all bottles will be sold on time
+
+We can then form the final equation:
+
+Maximum Profit = $5(12n) - $12n - $50 - ($50 * ceiling rounded((12n)/150)) - (($1.307)12n)
+
+The participant started with $1000 so the final maximum balance will be $1000 higher than the maximum profit.
