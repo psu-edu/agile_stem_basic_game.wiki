@@ -86,7 +86,7 @@ This script handles the player keyboard input to load UI screens. It also makes 
 
 This script handles the money/points that a player has as they play the game. It is called by other scripts to take away money from the user for actions such as ordering bottles or running the machines. It also has scripts to give money to the user when they sell the bottles. It also has functions to save the score to files for leaderboard and highscore purposes.
 
-[[Money Tracker]]
+[[Money Tracking]]
 
 ## ConveyorLine
 
