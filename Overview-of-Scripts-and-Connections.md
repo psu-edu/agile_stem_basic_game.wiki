@@ -70,7 +70,7 @@ While the name of this script is similar for the forklift orders, this script is
 
 This script handles the specifics of each level when they are loaded. It utilizes the GameData object to know which level has been loaded. When the scene is loaded, it then calls a function for that level which goes to the other scripts to set how they should function for that level.
 
-[[Stage Manager]]
+[[Stage Controller]]
 
 ## TimeController
 
