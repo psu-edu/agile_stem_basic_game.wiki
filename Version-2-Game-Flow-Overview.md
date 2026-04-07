@@ -26,6 +26,7 @@
 
 ### Bottleneck Level 2 (Multiple Factory Lines Scene):
 - The player must complete the required tasks to continue to level 3
+- The game auto orders bottles for the player, the do not need to complete any set demand.
 - There is a bottleneck in the line which is causing bottles to backup, they must find which machine is set to a low speed and adjust it to the correct speed to continue
 - Answer required questions
 
