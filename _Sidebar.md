@@ -6,6 +6,7 @@
 ## Scripts
 - [[Overview of Scripts and Connections]]
 - [[Machine Scripts]]
+- [[Order Releases]]
 - [[Stage Controller]]
 - [[Data Collection]]
 - [[Video Recording]]
