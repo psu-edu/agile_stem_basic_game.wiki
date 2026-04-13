@@ -1,5 +1,7 @@
 # Machines
 
+[[Machine Scripts]]
+
 ## MachineManager
 
 This script is used for simulating a factory machine. When an object is added to the machine either through a collider trigger or another script, the time in which the object was added is put into a queue. The script then holds an internal clock and checks whether enough time has passed for the finished product to spawn. It is connected to the TimeController script to ensure that even if the game is sped up, the internal clock will update so that production will occur at a proportional rate. This script also utilizes the object pool when objects are removed or spawned.
