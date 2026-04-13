@@ -127,5 +127,6 @@ The bottle counter script is for the player to view the number of bottles within
 This script is used to connect to all of the other objects to take data on the game. It will take frequent notes on where the player is and the status of objects such as the bottle counters. Other scripts can also makes calls to this script in order to add an action to the recorded file. Some examples of this are scripts making note of when an order is created or when a bottle package is added to the demand counts. The purpose of the scripts is to collect data on all the actions of the game to then be analyzed for research purposes.
 
 [[Data Collection]]
+[[Video Recording]]
 
 
