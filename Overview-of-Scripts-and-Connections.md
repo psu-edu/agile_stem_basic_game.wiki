@@ -52,6 +52,8 @@ This script is for controlling the speed of the conveyors. Within the Conveyors 
 
 # Ordering Releases
 
+[[Order Releases]]
+
 ## OrderUI
 
 This script is for taking and displaying order releases from the UI. When the user sets their desired order in then creates objects to store within the next forkliftOrderManager script. The set orders are then displayed within the other page of the UI.
