@@ -5,6 +5,7 @@
 
 ## Scripts
 - [[Overview of Scripts and Connections]]
+- [[Machine Scripts]]
 - [[Stage Controller]]
 - [[Data Collection]]
 - [[Video Recording]]
