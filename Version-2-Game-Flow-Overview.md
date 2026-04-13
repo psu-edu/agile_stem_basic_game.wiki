@@ -38,6 +38,10 @@
 ### Ordering Reflection
 - Answer Reflection questions on actions taken and challenges
 
+### Current Changes:
+- Uses bufferMachine instead of physical buffers
+- Different quests and level setups
+
 ### To be completed:
 - Looking over and updating Questions and Story elements
 - Add changes to the question answering system, so that the user can see each question individually and answer them one at a time. 
