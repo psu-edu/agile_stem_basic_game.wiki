@@ -64,6 +64,8 @@ This script is for sending out the forklifts at the time of the order. It manage
 
 # Demand
 
+[[Demand]]
+
 ## OrderUIManager
 
 While the name of this script is similar for the forklift orders, this script is for the demand of the number of packages requested of the player. It is capable of autogenerating random orders at set intervals. It will then notify the user of the demand which they will have the ability to complete within the UI. When the robot arms pick up a package it will add counts to this demand script, which the user can use to complete these demand orders. When the demands are completed it uses the PointsTracker script to give earned money to the user based on the number of bottles sold and whether the demand was completed on time or not.
