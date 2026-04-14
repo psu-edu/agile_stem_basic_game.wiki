@@ -7,6 +7,7 @@
 - [[Overview of Scripts and Connections]]
 - [[Machine Scripts]]
 - [[Order Releases]]
+- [[Demand]]
 - [[Stage Controller]]
 - [[Data Collection]]
 - [[Video Recording]]
