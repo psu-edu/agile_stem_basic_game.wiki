@@ -8,7 +8,7 @@ After you merge your branch with an unchanged scene, you can then make a hotfix 
 
 This is the easiest way to prevent scene conflicts in Unity, simple merge only your saved assets and readd them into the scene after the merge.
 
-The steps that I use for merging are:
+The steps that I use for merging when there are conflicts:
 
 1. Make a new branch from the one you want to merge into.
 2. Make copies of the scripts and prefab assets that you want to merge into that branch.
