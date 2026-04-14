@@ -7,3 +7,12 @@ Instead of trying to merge the scenes themselves, I took the path of always keep
 After you merge your branch with an unchanged scene, you can then make a hotfix to the main where you take your saved asset and redrag it back into the main scene. Then just commit these changes to the main. 
 
 This is the easiest way to prevent scene conflicts in Unity, simple merge only your saved assets and readd them into the scene after the merge.
+
+The steps that I use for merging are:
+
+1. Make a new branch from the one you want to merge into.
+2. Make copies of the scripts and prefab assets that you want to merge into that branch.
+3. Go into the newly created branch and move the assets back into that branch and into the scene.
+4. Merge the newly created branch back into the branch that you want to merge into.
+
+The purpose of creating a new branch is to allow you to test and make sure the assets are added in properly before impacting the desired branch.
