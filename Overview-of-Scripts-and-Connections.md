@@ -39,7 +39,7 @@ This script is used to replace the physical buffer which relied on physics inter
 
 This feature is currently unused in the level design but is a potential feature for future use. If it is active, it will cause a machine to lose health at a set rate. The player can then click on the button to repair the machine for a cost and a repair time. It is connected to the pointsTracker script to have the user lose money for the repair.
 
-## [FunnelCounter(https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Bottle%20Counting/funnelCounter.cs)
+## [FunnelCounter](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Bottle%20Counting/funnelCounter.cs)
 
 This script is used to store the bottles within a funnel after they are ordered. When the forklift comes in from forkliftOrderingManager script, it attempts to add bottles to the funnel. If the funnel is full, it rejects bottles from being added which causes the forklift to have to wait, adding a delay cost. This script will also handle the release of bottles from the funnel into the next machine. It will attempt to add a bottle to the next machine, which if the machine can accept another bottle will add to that machines queue. At the same time, it will spawn a bottle onto the conveyor, this bottle spawned is entirely a visual effect.
 
