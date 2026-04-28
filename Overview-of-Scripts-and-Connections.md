@@ -2,32 +2,32 @@
 
 [[Machine Scripts]]
 
-## MachineManager
-[MachineManager](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Machines/MachineManager.cs)
+## [MachineManager](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Machines/MachineManager.cs)
 
 This script is used for simulating a factory machine. When an object is added to the machine either through a collider trigger or another script, the time in which the object was added is put into a queue. The script then holds an internal clock and checks whether enough time has passed for the finished product to spawn. It is connected to the TimeController script to ensure that even if the game is sped up, the internal clock will update so that production will occur at a proportional rate. This script also utilizes the object pool when objects are removed or spawned.
 
-## MachineSpawnControl
+## [MachineSpawnControl](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Machines/MachineSpawnControl.cs)
+
 
 This script is solely as a speed controller for the interactions between the funnel counter and machine manager scripts for the first machine. It ensures that the speeds of both of these scripts are held constant to each other.
 
-## MachineSpeedControl
+## [MachineSpeedController](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Button Systems/MachineSpeedController.cs)
 
 This is the general speed control for the machine manager. It is connected the object with buttons that the player can interact with the change the speed of the machine. It is currently only used for the bottle filling machine.
 
-## PackagingMachineManager
+## [PackagingMachineManager](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Machines/PackagingMachineManager.cs)
 
 This machine is almost exactly the same as the other machine manager except it can handle the necessary interaction of multiple bottles turning into one package. 
 
-## PackagingMachineSpeedController
+## [PackagingMachineSpeedController](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Button Systems/PackagingMachineSpeedController.cs)
 
 Again, the same as the normal machine speed control, except for the packaging machine.
 
-## HeatingMachineManager
+## [HeatingMachineManager](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Machines/HeatingMachineManager.cs)
 
 This machine is almost exactly the same as the other machine manager except it can handle the necessary feature of turning packages of a certain number of bottles into the same heated version of that package.
 
-## HeatingMachineSpeedControl
+## [HeatingMachineSpeedControl](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Button Systems/HeatingMachineSpeedControl.cs)
 
 Again, the same as the normal machine speed control, except for the heating machine.
 
