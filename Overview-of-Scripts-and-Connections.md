@@ -11,7 +11,7 @@ This script is used for simulating a factory machine. When an object is added to
 
 This script is solely as a speed controller for the interactions between the funnel counter and machine manager scripts for the first machine. It ensures that the speeds of both of these scripts are held constant to each other.
 
-## [MachineSpeedController](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Button Systems/MachineSpeedController.cs)
+## [MachineSpeedController](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/'Button Systems'/MachineSpeedController.cs)
 
 This is the general speed control for the machine manager. It is connected the object with buttons that the player can interact with the change the speed of the machine. It is currently only used for the bottle filling machine.
 
@@ -19,7 +19,7 @@ This is the general speed control for the machine manager. It is connected the o
 
 This machine is almost exactly the same as the other machine manager except it can handle the necessary interaction of multiple bottles turning into one package. 
 
-## [PackagingMachineSpeedController](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Button Systems/PackagingMachineSpeedController.cs)
+## [PackagingMachineSpeedController](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/'Button Systems'/PackagingMachineSpeedController.cs)
 
 Again, the same as the normal machine speed control, except for the packaging machine.
 
@@ -27,7 +27,7 @@ Again, the same as the normal machine speed control, except for the packaging ma
 
 This machine is almost exactly the same as the other machine manager except it can handle the necessary feature of turning packages of a certain number of bottles into the same heated version of that package.
 
-## [HeatingMachineSpeedControl](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/Button Systems/HeatingMachineSpeedControl.cs)
+## [HeatingMachineSpeedControl](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/'Button Systems'/HeatingMachineSpeedControl.cs)
 
 Again, the same as the normal machine speed control, except for the heating machine.
 
