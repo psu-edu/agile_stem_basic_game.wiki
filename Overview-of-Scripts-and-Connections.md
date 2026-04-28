@@ -11,7 +11,7 @@ This script is used for simulating a factory machine. When an object is added to
 
 This script is solely as a speed controller for the interactions between the funnel counter and machine manager scripts for the first machine. It ensures that the speeds of both of these scripts are held constant to each other.
 
-## [MachineSpeedController]("https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/'Button Systems'/MachineSpeedController.cs")
+## [MachineSpeedController](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/'Button-Systems'/MachineSpeedController.cs)
 
 This is the general speed control for the machine manager. It is connected the object with buttons that the player can interact with the change the speed of the machine. It is currently only used for the bottle filling machine.
 
