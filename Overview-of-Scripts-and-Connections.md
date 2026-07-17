@@ -127,6 +127,7 @@ The bottle counter script is for the player to view the number of bottles within
 
 ## [DefectCounter](https://github.com/psu-edu/agile_stem_basic_game/blob/defect-production/AGILE_STEM_GAME/Assets/_Scripts/defectCounter.cs)
 * NOTE: set the above link to the DefectCounter script in main once the feature has been fully merged
+
 The defect counter script allows the player to view the number of defects a particular machine has produced. It operates based on the totalDefects variable recorded in each of the individual MachineManager scripts.
 
 ## [DataCollector](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/DataCollection/DataCollector.cs)
