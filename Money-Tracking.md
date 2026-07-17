@@ -18,7 +18,7 @@
 ## Cost Equation:
 CurrentMoney = StartingMoney  
 -((CostPerSecond)(SecondsPast)+(CostPerBottle)(BottlesOrdered)+(CostPerShipment)(NumShipmentOrdered)+(CostPerOrder)(NumOrderMade)+(CostForStorage)(TotalTimeStored))  
-+((ProfitPerOnTime)(NumOnTimeBottles)+(ProfitPerLate)(NumLateBottles))
++((ProfitPerOnTime)(NumOnTimeBottles)+(ProfitPerLate)(NumLateBottles))-(NumBottle/PackageDefects)(CostPerBottle/Package)
 
 ## Estimating Maximum Profit
 
