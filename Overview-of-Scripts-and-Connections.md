@@ -126,7 +126,7 @@ The notes manager script is for having the player take detailed notes as they pl
 The bottle counter script is for the player to view the number of bottles within an area of the conveyor line. It works through two triggers which take note of when bottles enter and exit the area. While these scripts are still in the game, a lot of the game does not rely as much on physics, so these could likely be replaced with the counters within the machines.
 
 ## [DefectCounter](https://github.com/psu-edu/agile_stem_basic_game/blob/defect-production/AGILE_STEM_GAME/Assets/_Scripts/defectCounter.cs)
-
+* NOTE: set the above link to the DefectCounter script in main once the feature has been fully merged
 The defect counter script allows the player to view the number of defects a particular machine has produced. It operates based on the totalDefects variable recorded in each of the individual MachineManager scripts.
 
 ## [DataCollector](https://github.com/psu-edu/agile_stem_basic_game/blob/main/AGILE_STEM_GAME/Assets/_Scripts/DataCollection/DataCollector.cs)
