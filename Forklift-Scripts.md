@@ -1,0 +1,5 @@
+The forklift scripts have been reworked from their original form to handle two forklifts working together to put 4 different objects onto pallets. The two scripts that make this up are the TwoArmController and Grab scripts.
+
+The TwoArmController script is used to detect when a package enters the area in which it can be grabbed. The package is then put into a queue to be grabbed when the forklift is able to. It then has the correct forklift do the correct animation based on which package it is grabbing so that it is put on the pallet. 
+
+The Grab script is called midway through the animation to attach the object to the robot arm so that the package moves with it. It will then detach the object when it is placed on the pallet at put it in the correct location on the pallet. When the grab script drops off the package on the pallet, it adds that package to the storage count within the Demand UI and removes that many bottles from the point trackers storage count for counting what is currently in the line.
