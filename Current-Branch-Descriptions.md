@@ -10,8 +10,8 @@ Game-Version-1-OnlyLevelThree: The same as the Game Version 1, but with only the
 
 Game-Version-2-Setup: The second version of the game, includes an ordering challenge level, a bottle neck challenge level, and a combined level, still in progress, will need updated Questions UI and Chat Assistant.
 
-defect-production: Now contains Version-1 of the game with the additions of the machine breaking and defect production features. To be merged into main once the Chat Assistant feature has been completed.
+defect-production: Now contains Version-1 of the game with the additions of the machine breaking and defect production features. To be merged into main once the Chat Assistant feature has been completed. Feature complete, will need to be merged with a game-version-3 branch.
 
-machine-breaking-system: In progress branch being used to develop feature of machines breaking depending on how fast they are working.
+machine-breaking-system: In progress branch being used to develop feature of machines breaking depending on how fast they are working. Feature complete, will need to be merged with a game-version-3 branch.
 
-ChatAssistant: contains openAI chat assistant feature to support student, needs to be merged to main
+ChatAssistant: contains openAI chat assistant feature to support student, it is currently being updated with more context
