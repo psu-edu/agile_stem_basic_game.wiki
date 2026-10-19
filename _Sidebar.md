@@ -6,6 +6,7 @@
 
 ## Scripts
 - [[Overview of Scripts and Connections]]
+- [[Chat Assistant]]
 - [[Machine Scripts]]
 - [[Order Releases]]
 - [[Demand]]
