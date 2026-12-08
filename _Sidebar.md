@@ -3,6 +3,7 @@
 - [[Version 1 Game Flow Overview]]
 - [[Version 2 Game Flow Overview]]
 - [[Localization and Start Screen Canvas Organization]]
+- [[Update Log]]
 
 ## Scripts
 - [[Overview of Scripts and Connections]]
